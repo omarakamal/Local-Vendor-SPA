@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import { setAuth } from "../lib/api";
+import { setAuth } from "../services/api";
 
 export const useAuth = create((set) => ({
   access: localStorage.getItem("access") || null,
